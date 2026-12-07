@@ -10,7 +10,7 @@ An 8-week (~80-hour) hands-on investigation portfolio documenting practical Secu
 
 | Folder | Focus Area | Core Tools | Status |
 | :--- | :--- | :--- | :--- |
-| [`01-linux-windows-logs/`](./01-linux-windows-logs/) | Linux & Windows Security Log Investigation | Kali Linux (`grep`, `journalctl`), Windows Event Viewer | In Progress |
+| [`01-linux-windows-logs/`](./01-linux-windows-logs/) | Linux & Windows Security Log Investigation | Kali Linux (`grep`, `journalctl`), Windows Event Viewer | Completed |
 | [`02-network-traffic-analysis/`](./02-network-traffic-analysis/) | Network Traffic & PCAP Analysis | Wireshark, `tcpdump` | Upcoming |
 | [`03-siem-investigations/`](./03-siem-investigations/) | SIEM Event Investigation & Detection Queries | Splunk, Google SecOps | Upcoming |
 | [`04-suricata-detection/`](./04-suricata-detection/) | Network Intrusion Detection & Rule Analysis | Suricata, Wireshark | Upcoming |
